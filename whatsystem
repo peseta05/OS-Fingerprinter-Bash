@@ -36,5 +36,5 @@ if [[ "$ttl" -le 64 ]]; then
 elif [[ "$ttl" -le 128 ]]; then
 	echo "[+] El host: $direccion con TTL: $ttl, Es un Sistema Operativo Windows."
 else
-	echo "[+] El host: $direccion con TTL: $ttl, Es un Dispositivo de Red o un sistema Unix antiguo."
+	echo "[+] El host: $direccion con TTL: $ttl, Es un Dispositivo de Red o un Sistema Unix antiguo."
 fi
